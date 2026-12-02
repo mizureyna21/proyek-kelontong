@@ -1,0 +1,21 @@
+id_barang,nama_barang,kategori,harga_beli,harga_jual,stok_saat_ini,daya_tahan_hari,nama_supplier
+B01,Beras 5kg,Sembako,68000,75000,12,180,UD Sumber Pangan
+B02,Minyak Goreng 1L,Sembako,16500,18500,7,365,UD Sumber Pangan
+B03,Gula Pasir 1kg,Sembako,16000,18000,22,365,UD Sumber Pangan
+B04,Telur (per kg),Sembako,27000,30000,22,14,Peternakan Makmur
+B05,Mie Instan,Makanan Instan,2800,3500,81,240,CV Indo Grosir
+B06,Kopi Sachet,Minuman,1300,2000,35,365,CV Indo Grosir
+B07,Teh Celup isi 25,Minuman,5500,7000,5,540,CV Indo Grosir
+B08,Susu Kental Manis,Minuman,10500,12500,20,365,CV Indo Grosir
+B09,Sabun Mandi,Kebersihan,3200,4500,4,1095,Toko Grosir Sejahtera
+B10,Deterjen 800g,Kebersihan,17000,20000,11,730,Toko Grosir Sejahtera
+B11,Garam 250g,Bumbu Dapur,2500,3500,7,1095,UD Sumber Pangan
+B12,Tepung Terigu 1kg,Sembako,11000,13000,3,180,UD Sumber Pangan
+B13,Kecap Manis 135ml,Bumbu Dapur,9000,11000,2,540,CV Indo Grosir
+B14,Saus Sambal 135ml,Bumbu Dapur,7000,9000,2,365,CV Indo Grosir
+B15,Air Mineral Galon,Minuman,17000,20000,10,90,Depot Air Tirta
+B16,Rokok (per bungkus),Rokok,28000,31000,22,365,Agen Rokok Jaya
+B17,Gas LPG 3kg,Kebutuhan Rumah,18000,22000,19,730,Pangkalan LPG Berkah
+B18,Sarden Kaleng,Makanan Instan,9500,12000,5,730,CV Indo Grosir
+B19,Kerupuk,Makanan Ringan,8000,10000,1,60,Home Industri Bu Sri
+B20,Permen (per bungkus),Makanan Ringan,6000,8000,4,365,CV Indo Grosir

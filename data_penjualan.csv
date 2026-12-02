@@ -1,0 +1,301 @@
+id_barang,minggu_ke,periode,jumlah_terjual,stok_awal
+B01,1,Weekday,28,38
+B02,1,Weekday,29,39
+B03,1,Weekday,33,33
+B04,1,Weekday,29,54
+B05,1,Weekday,107,155
+B06,1,Weekday,102,104
+B07,1,Weekday,11,13
+B08,1,Weekday,14,19
+B09,1,Weekday,11,17
+B10,1,Weekday,8,13
+B11,1,Weekday,6,13
+B12,1,Weekday,13,14
+B13,1,Weekday,9,16
+B14,1,Weekday,5,8
+B15,1,Weekday,23,29
+B16,1,Weekday,47,68
+B17,1,Weekday,17,29
+B18,1,Weekday,6,7
+B19,1,Weekday,6,7
+B20,1,Weekday,4,6
+B01,2,Weekday,21,36
+B02,2,Weekday,25,45
+B03,2,Weekday,35,35
+B04,2,Weekday,36,51
+B05,2,Weekday,141,178
+B06,2,Weekday,78,139
+B07,2,Weekday,11,12
+B08,2,Weekday,13,18
+B09,2,Weekday,17,23
+B10,2,Weekday,11,12
+B11,2,Weekday,10,10
+B12,2,Weekday,11,16
+B13,2,Weekday,10,12
+B14,2,Weekday,7,8
+B15,2,Weekday,19,33
+B16,2,Weekday,46,46
+B17,2,Weekday,14,24
+B18,2,Weekday,4,5
+B19,2,Weekday,7,9
+B20,2,Weekday,3,5
+B01,3,Weekend,30,35
+B02,3,Weekend,35,35
+B03,3,Weekend,37,46
+B04,3,Weekend,38,38
+B05,3,Weekend,163,183
+B06,3,Weekend,97,111
+B07,3,Weekend,11,13
+B08,3,Weekend,20,23
+B09,3,Weekend,19,24
+B10,3,Weekend,10,14
+B11,3,Weekend,11,12
+B12,3,Weekend,12,16
+B13,3,Weekend,10,13
+B14,3,Weekend,10,12
+B15,3,Weekend,25,33
+B16,3,Weekend,39,54
+B17,3,Weekend,23,23
+B18,3,Weekend,5,8
+B19,3,Weekend,7,7
+B20,3,Weekend,4,4
+B01,4,Tanggal Gajian,39,39
+B02,4,Tanggal Gajian,37,41
+B03,4,Tanggal Gajian,41,41
+B04,4,Tanggal Gajian,39,39
+B05,4,Tanggal Gajian,171,171
+B06,4,Tanggal Gajian,149,149
+B07,4,Tanggal Gajian,18,18
+B08,4,Tanggal Gajian,19,19
+B09,4,Tanggal Gajian,18,18
+B10,4,Tanggal Gajian,13,13
+B11,4,Tanggal Gajian,8,8
+B12,4,Tanggal Gajian,17,17
+B13,4,Tanggal Gajian,10,10
+B14,4,Tanggal Gajian,7,7
+B15,4,Tanggal Gajian,20,20
+B16,4,Tanggal Gajian,53,54
+B17,4,Tanggal Gajian,24,24
+B18,4,Tanggal Gajian,8,8
+B19,4,Tanggal Gajian,8,8
+B20,4,Tanggal Gajian,5,5
+B01,5,Weekday,24,27
+B02,5,Weekday,30,39
+B03,5,Weekday,30,42
+B04,5,Weekday,28,59
+B05,5,Weekday,110,154
+B06,5,Weekday,79,144
+B07,5,Weekday,12,14
+B08,5,Weekday,13,19
+B09,5,Weekday,16,16
+B10,5,Weekday,12,13
+B11,5,Weekday,6,11
+B12,5,Weekday,14,20
+B13,5,Weekday,12,17
+B14,5,Weekday,6,11
+B15,5,Weekday,17,27
+B16,5,Weekday,31,51
+B17,5,Weekday,22,23
+B18,5,Weekday,6,6
+B19,5,Weekday,6,8
+B20,5,Weekday,5,7
+B01,6,Weekend,27,28
+B02,6,Weekend,37,50
+B03,6,Weekend,38,39
+B04,6,Weekend,36,36
+B05,6,Weekend,162,162
+B06,6,Weekend,100,100
+B07,6,Weekend,12,13
+B08,6,Weekend,20,21
+B09,6,Weekend,14,16
+B10,6,Weekend,10,16
+B11,6,Weekend,10,11
+B12,6,Weekend,15,16
+B13,6,Weekend,14,14
+B14,6,Weekend,8,8
+B15,6,Weekend,23,23
+B16,6,Weekend,43,59
+B17,6,Weekend,22,22
+B18,6,Weekend,5,5
+B19,6,Weekend,9,10
+B20,6,Weekend,4,4
+B01,7,Weekend,27,27
+B02,7,Weekend,31,31
+B03,7,Weekend,33,34
+B04,7,Weekend,38,48
+B05,7,Weekend,166,203
+B06,7,Weekend,117,123
+B07,7,Weekend,17,17
+B08,7,Weekend,16,16
+B09,7,Weekend,17,17
+B10,7,Weekend,10,15
+B11,7,Weekend,8,10
+B12,7,Weekend,15,15
+B13,7,Weekend,12,16
+B14,7,Weekend,8,8
+B15,7,Weekend,21,21
+B16,7,Weekend,37,63
+B17,7,Weekend,18,22
+B18,7,Weekend,5,8
+B19,7,Weekend,8,8
+B20,7,Weekend,4,6
+B01,8,Tanggal Gajian,41,42
+B02,8,Tanggal Gajian,33,33
+B03,8,Tanggal Gajian,35,35
+B04,8,Tanggal Gajian,40,46
+B05,8,Tanggal Gajian,151,151
+B06,8,Tanggal Gajian,104,151
+B07,8,Tanggal Gajian,15,15
+B08,8,Tanggal Gajian,21,22
+B09,8,Tanggal Gajian,19,19
+B10,8,Tanggal Gajian,17,17
+B11,8,Tanggal Gajian,10,13
+B12,8,Tanggal Gajian,13,13
+B13,8,Tanggal Gajian,11,11
+B14,8,Tanggal Gajian,8,8
+B15,8,Tanggal Gajian,29,31
+B16,8,Tanggal Gajian,59,59
+B17,8,Tanggal Gajian,21,21
+B18,8,Tanggal Gajian,7,7
+B19,8,Tanggal Gajian,6,6
+B20,8,Tanggal Gajian,5,5
+B01,9,Weekend,30,30
+B02,9,Weekend,27,35
+B03,9,Weekend,31,32
+B04,9,Weekend,52,56
+B05,9,Weekend,143,143
+B06,9,Weekend,115,115
+B07,9,Weekend,17,17
+B08,9,Weekend,16,16
+B09,9,Weekend,16,16
+B10,9,Weekend,10,12
+B11,9,Weekend,10,10
+B12,9,Weekend,15,15
+B13,9,Weekend,11,14
+B14,9,Weekend,7,10
+B15,9,Weekend,18,30
+B16,9,Weekend,49,66
+B17,9,Weekend,24,27
+B18,9,Weekend,6,7
+B19,9,Weekend,6,6
+B20,9,Weekend,4,5
+B01,10,Weekday,23,38
+B02,10,Weekday,29,36
+B03,10,Weekday,25,36
+B04,10,Weekday,34,38
+B05,10,Weekday,131,199
+B06,10,Weekday,95,147
+B07,10,Weekday,12,15
+B08,10,Weekday,13,15
+B09,10,Weekday,15,18
+B10,10,Weekday,10,15
+B11,10,Weekday,7,10
+B12,10,Weekday,14,16
+B13,10,Weekday,8,16
+B14,10,Weekday,7,7
+B15,10,Weekday,18,29
+B16,10,Weekday,45,63
+B17,10,Weekday,16,26
+B18,10,Weekday,4,6
+B19,10,Weekday,6,7
+B20,10,Weekday,3,6
+B01,11,Weekend,31,41
+B02,11,Weekend,34,45
+B03,11,Weekend,28,36
+B04,11,Weekend,50,52
+B05,11,Weekend,172,192
+B06,11,Weekend,93,139
+B07,11,Weekend,16,19
+B08,11,Weekend,19,20
+B09,11,Weekend,14,23
+B10,11,Weekend,11,11
+B11,11,Weekend,10,11
+B12,11,Weekend,15,15
+B13,11,Weekend,13,13
+B14,11,Weekend,8,11
+B15,11,Weekend,23,33
+B16,11,Weekend,44,44
+B17,11,Weekend,24,24
+B18,11,Weekend,5,8
+B19,11,Weekend,7,9
+B20,11,Weekend,5,5
+B01,12,Weekend,28,29
+B02,12,Weekend,28,49
+B03,12,Weekend,31,31
+B04,12,Weekend,36,39
+B05,12,Weekend,132,155
+B06,12,Weekend,84,119
+B07,12,Weekend,14,19
+B08,12,Weekend,22,23
+B09,12,Weekend,14,14
+B10,12,Weekend,12,14
+B11,12,Weekend,9,13
+B12,12,Weekend,15,15
+B13,12,Weekend,12,16
+B14,12,Weekend,10,11
+B15,12,Weekend,24,33
+B16,12,Weekend,48,48
+B17,12,Weekend,23,23
+B18,12,Weekend,7,8
+B19,12,Weekend,9,10
+B20,12,Weekend,5,7
+B01,13,Tanggal Gajian,39,41
+B02,13,Tanggal Gajian,36,44
+B03,13,Tanggal Gajian,36,36
+B04,13,Tanggal Gajian,39,39
+B05,13,Tanggal Gajian,147,147
+B06,13,Tanggal Gajian,111,111
+B07,13,Tanggal Gajian,14,14
+B08,13,Tanggal Gajian,19,19
+B09,13,Tanggal Gajian,19,19
+B10,13,Tanggal Gajian,10,10
+B11,13,Tanggal Gajian,9,9
+B12,13,Tanggal Gajian,14,20
+B13,13,Tanggal Gajian,10,10
+B14,13,Tanggal Gajian,11,11
+B15,13,Tanggal Gajian,23,23
+B16,13,Tanggal Gajian,43,43
+B17,13,Tanggal Gajian,24,24
+B18,13,Tanggal Gajian,6,6
+B19,13,Tanggal Gajian,10,10
+B20,13,Tanggal Gajian,5,6
+B01,14,Weekend,23,27
+B02,14,Weekend,37,37
+B03,14,Weekend,32,47
+B04,14,Weekend,33,53
+B05,14,Weekend,153,178
+B06,14,Weekend,96,96
+B07,14,Weekend,15,19
+B08,14,Weekend,16,16
+B09,14,Weekend,16,22
+B10,14,Weekend,11,13
+B11,14,Weekend,9,11
+B12,14,Weekend,17,19
+B13,14,Weekend,11,11
+B14,14,Weekend,10,10
+B15,14,Weekend,23,30
+B16,14,Weekend,59,61
+B17,14,Weekend,21,21
+B18,14,Weekend,6,7
+B19,14,Weekend,8,8
+B20,14,Weekend,5,5
+B01,15,Weekday,24,30
+B02,15,Weekday,31,46
+B03,15,Weekday,26,41
+B04,15,Weekday,32,47
+B05,15,Weekday,111,161
+B06,15,Weekday,80,106
+B07,15,Weekday,14,17
+B08,15,Weekday,15,21
+B09,15,Weekday,12,16
+B10,15,Weekday,10,13
+B11,15,Weekday,8,9
+B12,15,Weekday,12,18
+B13,15,Weekday,9,10
+B14,15,Weekday,6,9
+B15,15,Weekday,19,29
+B16,15,Weekday,37,55
+B17,15,Weekday,18,31
+B18,15,Weekday,5,6
+B19,15,Weekday,5,7
+B20,15,Weekday,4,6
